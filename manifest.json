@@ -1,0 +1,11 @@
+{
+  "name": "WAIORA — A mindful personal wellbeing diary",
+  "short_name": "WAIORA",
+  "description": "A little more in tune with yourself.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ed",
+  "theme_color": "#f7f4ed",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
