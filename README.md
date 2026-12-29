@@ -1,22 +1,30 @@
-# WAIORA
-A mindful personal wellbeing diary. A little more in tune with yourself.
+# WAIORA — A little more in tune with yourself
+
+A local-first personal wellbeing diary. This is a static HTML/CSS/JavaScript app designed for GitHub Pages. Personal entries are stored in the browser on the device; they are not sent to GitHub.
 
 ## Upload to GitHub Pages
-1. Extract the ZIP file.
-2. Open your `Waiora` GitHub repository.
+
+1. Extract this ZIP.
+2. Open the `Waiora` GitHub repository.
 3. Choose **Add file → Upload files**.
-4. Upload the contents of this folder (not the enclosing `waiora` folder): `index.html`, `manifest.json`, `service-worker.js`, `icon.svg`, and `README.md`.
-5. Commit the files to the `main` branch.
-6. In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-7. GitHub will show the Pages address after deployment.
+4. Upload the contents of this `waiora` folder (including `index.html`, `assets`, `manifest.json`, `service-worker.js` and `icon.svg`) to the repository root.
+5. Commit the files.
+6. In **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
 
-## Privacy and storage
-WAIORA stores diary records in the browser's local storage on the device. It does not send diary records to a server. The static app files are hosted by GitHub Pages; personal records are not uploaded to GitHub. Use **Settings → Download backup** regularly. Clearing browser/site data can erase local records. Use the same browser and device to access the same diary; this first version does not sync between devices.
+## Visual asset library
 
-## Current build
-Includes Today check-in, diary entries, food and movement logging, medication/supplement list, little moments, colour year diary, monthly calendar, basic weekly summaries, JSON backup and restore, and a basic offline app shell.
+The visual library uses two complementary approved directions: the botanical/editorial artwork and the soft watercolour landscape with layered sage hills, ivory sky, terracotta sun and bird silhouettes.
 
-Nutrition estimates are optional and user-entered; the app does not claim to calculate precise calories or health outcomes. This is a personal diary, not medical advice or a clinical record system.
+- `assets/branding/` — WAIORA wordmark and standalone app icon.
+- `assets/icons/` — individual SVG icons, plus the SVG symbol sheet used by the navigation.
+- `assets/illustrations/` — individually named PNG illustrations and the original approved landscape artwork (`waiora-watercolour-landscape.webp`).
 
-## Visual assets
-The `assets/` folder contains WAIORA's botanical illustrations and reusable line-icon symbols. These are bundled locally and do not load from third-party image services.
+The landscape artwork is a standalone image file and is used as the Today screen banner. The botanical illustrations remain separate assets for future screen-specific use. No contact sheet is used as an in-app image.
+
+## Local data and backups
+
+The current app stores entries in browser localStorage. Use **Settings → Download backup** regularly. Browser data can be lost if site data is cleared or the app is opened in a different browser/device. Restoring a backup replaces the current WAIORA records after confirmation. No cloud sync or analytics are included.
+
+## Current feature scope
+
+Today check-in, diary entries, food and movement logging, medication and supplement list, little moments, colour year view, weekly summaries, and JSON backup/restore are included. This is an early functional build; more detailed tracker customisation and richer insight features can be added in later iterations.
