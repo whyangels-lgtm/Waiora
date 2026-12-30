@@ -28,12 +28,3 @@ The current app stores entries in browser localStorage. Use **Settings → Downl
 ## Current feature scope
 
 Today check-in, diary entries, food and movement logging, medication and supplement list, little moments, colour year view, weekly summaries, and JSON backup/restore are included. This is an early functional build; more detailed tracker customisation and richer insight features can be added in later iterations.
-
-
-## Project files
-
-- `index.html` — app structure and entry point.
-- `styles.css` — visual styling and responsive layout.
-- `app.js` — app interactions and local data handling.
-- `service-worker.js` — offline caching.
-- `assets/` — individual icons, illustrations and branding files.
