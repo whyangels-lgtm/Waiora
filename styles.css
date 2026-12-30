@@ -11,3 +11,46 @@
 #todayCare+.actions .btn{flex:1;min-width:130px;white-space:normal}
 .welcome>.btn{flex-shrink:0}
 @media(max-width:480px){.moods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.mood{width:100%}.mood:last-child{grid-column:1/-1}}
+
+
+/* Refined form controls: softer, clearer and consistent across the app */
+.field{gap:8px;min-width:0}
+.field label{font-size:11px;letter-spacing:.025em;color:#687267;font-weight:600}
+.field input,.field select,.field textarea,select:not(.nav select){min-height:44px;border:1px solid #dedfd5;border-radius:13px;padding:11px 13px;background-color:#fffefa;color:var(--ink);box-shadow:0 1px 2px #393c3210;transition:border-color .18s ease,box-shadow .18s ease,background .18s ease}
+.field input::placeholder,.field textarea::placeholder{color:#aaa99f}
+.field input:hover,.field select:hover,.field textarea:hover{border-color:#bdc8b9;background-color:#fff}
+.field input:focus,.field select:focus,.field textarea:focus,select:focus{outline:none;border-color:#91a58e;box-shadow:0 0 0 3px #9eaf9828;background:#fff}
+.field select,select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23778072' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;background-size:15px;padding-right:39px}
+.field textarea{line-height:1.55;min-height:100px}
+.moods{gap:9px}
+.mood{min-height:43px;padding:10px 13px;border-radius:14px;background:#fffefa;transition:background .16s ease,border-color .16s ease,transform .16s ease}
+.mood:hover{border-color:#c7d0c2;background:#f8faf6}
+.mood:focus-visible,.btn:focus-visible{outline:3px solid #a5b8a1;outline-offset:2px}
+.mood.selected{background:#f2e4dc;border-color:#c9826c;color:#62483e;box-shadow:inset 0 0 0 1px #c9826c30}
+#modal>.card{border-radius:24px;padding:23px;box-shadow:0 24px 70px #1d261d30}
+#modal .formgrid{gap:15px}
+#modal .actions{padding-top:4px}
+@media(max-width:480px){.moods{grid-template-columns:repeat(2,minmax(0,1fr))}.mood:last-child{grid-column:auto}.field input,.field select,.field textarea{font-size:16px}}
+
+
+/* Final polish: consistent, accessible controls and calmer spacing */
+:root{--control-bg:#fffefa;--control-border:#dddcd1;--control-focus:#8fa58c}
+input,select,textarea{font-family:'DM Sans',sans-serif}
+.field input,.field select,.field textarea{min-height:47px;padding:12px 14px;border:1px solid var(--control-border);border-radius:14px;background:var(--control-bg);color:var(--ink);box-shadow:0 1px 2px #343b3508}
+.field textarea{min-height:108px}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--control-focus);box-shadow:0 0 0 3px #9eaf982e}
+.field select{cursor:pointer}
+.field input[type=number]{font-variant-numeric:tabular-nums}
+.moods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.mood{width:100%;text-align:left;display:flex;align-items:center;gap:7px;min-height:46px;padding:10px 12px;line-height:1.25}
+.mood.selected{background:#f1e4dc;border-color:#c9826c;color:#62483e}
+.btn{transition:background .16s ease,border-color .16s ease,transform .16s ease}
+.btn:hover{border-color:#b8c5b3;background:#f8faf6}
+.btn.primary:hover{background:#879b83;border-color:#879b83}
+#todayCare .metric{align-items:center}
+#todayCare .care-actions{display:flex;gap:6px;flex-wrap:wrap}
+#todayCare .care-actions .btn{padding:6px 9px;font-size:11px}
+#dailyCheckin .actions{align-items:center}
+#dailyCheckin .actions .btn{min-width:118px}
+@media(max-width:600px){.moods{grid-template-columns:repeat(2,minmax(0,1fr))}.mood{font-size:12px;min-height:44px}.formgrid{gap:11px}.field.full{grid-column:1/-1}}
+@media(min-width:601px) and (max-width:900px){.moods{grid-template-columns:repeat(3,minmax(0,1fr))}}
