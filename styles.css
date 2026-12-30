@@ -220,3 +220,23 @@ input,select,textarea{font-family:'DM Sans',sans-serif}
 .rank-chart .rank-medium{background:#c5a56d}
 .rank-chart .rank-high{background:#8fa58c}
 @media(max-width:700px){.insight-summary-grid,.insight-trends-grid{grid-template-columns:1fr}.insight-trends-grid>.card:last-child{grid-column:auto}}
+
+/* Optional period tracker */
+.period-panel{margin-top:13px;border:1px solid #ead9dc;border-radius:14px;background:#fbf5f5;overflow:hidden}
+.period-panel[hidden]{display:none!important}
+.period-summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;cursor:pointer;min-height:60px}
+.period-summary::-webkit-details-marker{display:none}
+.period-summary>span:first-child{display:grid;gap:3px;min-width:0}
+.period-summary strong{font:500 16px 'Playfair Display',serif;color:var(--ink)}
+.period-summary small{font-size:11px;color:var(--muted)}
+.period-toggle{width:28px;height:28px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;background:#f0e2e3;color:#8b5963;font-size:18px;transition:transform .2s}
+.period-panel[open] .period-toggle{transform:rotate(45deg)}
+.period-content{padding:0 16px 16px;border-top:1px solid #efdedf}
+.period-content>p{font-size:11px;margin:13px 0}
+.period-history{margin-top:17px;padding-top:13px;border-top:1px solid #efdedf}
+.period-history h3{font:500 16px 'Playfair Display',serif;margin:0 0 9px}
+.period-history-row{display:grid;grid-template-columns:1fr auto;gap:3px 10px;padding:8px 0;border-bottom:1px solid #f0e5e5;font-size:11px}
+.period-history-row span{color:#9b6570}.period-history-row small{grid-column:1/-1;color:var(--muted);line-height:1.4}
+.period-history-empty{font-size:11px}
+.period-settings .cardhead{align-items:center;margin:0}.period-settings .sub{font-size:12px;margin:5px 0 0;max-width:560px}
+@media(max-width:600px){.period-content{padding:0 12px 13px}.period-settings .cardhead{align-items:flex-start}}
