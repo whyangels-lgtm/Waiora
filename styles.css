@@ -141,3 +141,64 @@ input,select,textarea{font-family:'DM Sans',sans-serif}
 .evening-content .evening-choices button{flex:0 1 auto;min-height:40px;text-align:left;line-height:1.25}
 #dailyCheckin .morning-sleep input[type=time],.evening-content input[type=time]{min-height:44px;max-width:100%}
 @media(max-width:600px){#dailyCheckin .morning-sleep .choice-group button{flex:1 1 calc(33.333% - 6px);font-size:12px}.evening-content .evening-choices button{flex:1 1 calc(50% - 8px)}}
+
+
+/* WAIORA — Evening activity buttons */
+#dailyCheckin .evening-content .evening-choices {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+#dailyCheckin .evening-content .evening-choices button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 52px;
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fffefa;
+  color: #596257;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.35;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+/* Selected state */
+#dailyCheckin .evening-content .evening-choices button.selected {
+  background: var(--sage2);
+  border-color: #9aaa95;
+  color: #435846;
+  font-weight: 600;
+}
+
+/* Touch and keyboard accessibility */
+#dailyCheckin .evening-content .evening-choices button:focus-visible {
+  outline: 2px solid #82977f;
+  outline-offset: 2px;
+}
+
+@media (max-width: 420px) {
+  #dailyCheckin .evening-content .evening-choices {
+    gap: 7px;
+  }
+
+  #dailyCheckin .evening-content .evening-choices button {
+    min-height: 50px;
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+}
+
