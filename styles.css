@@ -127,3 +127,17 @@ input,select,textarea{font-family:'DM Sans',sans-serif}
 #today .card{box-shadow:0 8px 24px #514b3b09}
 #today .pause-feature{min-height:82px}
 @media(max-width:760px){.landscape-banner{height:112px;margin-bottom:14px}.landscape-caption{font-size:12px}#dailyCheckin{padding:16px}.checkin-summary{padding-top:12px}}
+
+/* Morning sleep choices and aligned evening routine controls */
+#dailyCheckin .morning-sleep{align-items:start;margin-bottom:2px}
+#dailyCheckin .morning-sleep .field{min-width:0}
+#dailyCheckin .morning-sleep .choice-group{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px;padding:0;border:0;background:transparent;min-height:0}
+#dailyCheckin .morning-sleep .choice-group button{flex:1 1 auto;min-width:66px;min-height:40px;padding:9px 11px;border:1px solid var(--line);border-radius:11px;background:#fffefa;color:#687166;font-size:12px;white-space:normal}
+#dailyCheckin .morning-sleep .choice-group button.selected{background:var(--sage2);border-color:#9cac96;color:#405442;box-shadow:inset 0 0 0 1px #9cac9638}
+.evening-content .formgrid{align-items:start;grid-template-columns:minmax(0,1fr)}
+.evening-content .field{width:100%;min-width:0;align-items:stretch}
+.evening-content .field label{display:block;margin:0 0 2px;line-height:1.4;text-align:left}
+.evening-content .evening-choices{display:flex;align-items:flex-start;justify-content:flex-start;width:100%;margin:0;gap:8px}
+.evening-content .evening-choices button{flex:0 1 auto;min-height:40px;text-align:left;line-height:1.25}
+#dailyCheckin .morning-sleep input[type=time],.evening-content input[type=time]{min-height:44px;max-width:100%}
+@media(max-width:600px){#dailyCheckin .morning-sleep .choice-group button{flex:1 1 calc(33.333% - 6px);font-size:12px}.evening-content .evening-choices button{flex:1 1 calc(50% - 8px)}}
