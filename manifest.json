@@ -1,5 +1,5 @@
 {
-  "name": "WAIORA — A mindful personal wellbeing diary",
+  "name": "WAIORA \u2014 A mindful personal wellbeing diary",
   "short_name": "WAIORA",
   "description": "A little more in tune with yourself.",
   "start_url": "./",
@@ -13,7 +13,19 @@
       "src": "assets/branding/waiora-app-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "assets/branding/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/branding/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
