@@ -85,3 +85,45 @@ input,select,textarea{font-family:'DM Sans',sans-serif}
 .evening-choices button:hover{border-color:#b9c5b4}
 .evening-choices button.selected{background:#e5ebe2;border-color:#9aaa95;color:#435846;font-weight:650}
 @media(max-width:600px){.evening-panel{padding:13px}.evening-choices button{font-size:11px;padding:8px 9px}}
+
+/* Compact optional evening details: keep the daily check-in calm. */
+.evening-panel{margin-top:14px;padding:0;border:1px solid var(--line);border-radius:14px;background:#faf9f5;overflow:hidden}
+.evening-summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 16px;cursor:pointer;min-height:58px}
+.evening-summary::-webkit-details-marker{display:none}
+.evening-summary>span:first-child{display:grid;gap:2px}
+.evening-summary .eyebrow{font-size:9px;letter-spacing:.12em;margin:0;color:var(--muted)}
+.evening-summary strong{font-family:var(--serif,Georgia,serif);font-size:17px;font-weight:500;color:var(--ink)}
+.evening-summary small{font-size:11px;color:var(--muted)}
+.evening-toggle{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#eeeee5;color:var(--ink);font-size:17px;flex:0 0 auto;transition:transform .2s}
+.evening-panel[open] .evening-toggle{transform:rotate(45deg)}
+.evening-content{padding:0 16px 16px;border-top:1px solid #ebe9df}
+.evening-content .formgrid{padding-top:15px}
+.evening-content .field label{font-size:12px}
+.evening-content input,.evening-content select{min-height:42px}
+@media(max-width:600px){.evening-summary{padding:11px 13px}.evening-content{padding:0 13px 13px}}
+
+/* Today page redesign: a quieter overview with details opened only when wanted. */
+.welcome{margin-bottom:16px}
+.landscape-banner{height:clamp(105px,14vw,155px);margin-bottom:16px;border-radius:19px}
+.landscape-caption{font-size:14px;padding:7px 11px}
+#dailyCheckin{padding:18px 20px}
+#dailyCheckin .cardhead{margin-bottom:0;align-items:center}
+#dailyCheckin .cardhead h2{font-size:20px}
+#dailyCheckin .cardhead .muted{font-size:11px;line-height:1.45;margin-top:4px}
+.checkin-details{margin-top:13px;border-top:1px solid var(--line)}
+.checkin-summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 2px 2px;cursor:pointer}
+.checkin-summary::-webkit-details-marker{display:none}
+.checkin-summary>span:first-child{display:grid;gap:3px;min-width:0}
+.checkin-summary strong{font:500 16px 'Playfair Display',serif;color:var(--ink)}
+.checkin-summary small{font-size:11px;color:var(--muted);line-height:1.45;overflow-wrap:anywhere}
+.checkin-open{width:28px;height:28px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;background:var(--sage2);color:#536b54;font-size:18px;transition:transform .2s}
+.checkin-details[open] .checkin-open{transform:rotate(45deg)}
+.checkin-content{padding-top:16px}
+#dailyCheckin .evening-panel{margin-top:15px}
+#dailyCheckin .actions{margin-top:15px}
+#dailyCheckin .actions .btn{width:100%}
+#today .grid{gap:16px}
+#today .stack{gap:16px}
+#today .card{box-shadow:0 8px 24px #514b3b09}
+#today .pause-feature{min-height:82px}
+@media(max-width:760px){.landscape-banner{height:112px;margin-bottom:14px}.landscape-caption{font-size:12px}#dailyCheckin{padding:16px}.checkin-summary{padding-top:12px}}
